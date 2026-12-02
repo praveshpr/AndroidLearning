@@ -22,7 +22,8 @@ skie= "99.0.0"
 kotlinx-serialization-json = { group = "org.jetbrains.kotlinx", name = "kotlinx-serialization-json", version.ref = "serialization-json" }
 kotlinx-coroutines-core = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-core", version.ref = "coroutines" }
 apollo-graphql = { group = "com.apollographql.apollo", name = "apollo-runtime", version = "5.1.0" }
-
+androidx-compose-bom = { group = "androidx.compose", name = "compose-bom", version.ref = "androidx-compose-bom" }
+androidx-compose-runtime = { group = "androidx.compose.runtime", name = "runtime" }
 
 
 
